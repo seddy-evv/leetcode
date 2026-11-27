@@ -240,6 +240,7 @@ Algos: Dynamic Arrays, Hash Usage, Hash Implementation, Prefix Sums
 
 
 Two pointers:
+Algos: Two Pointers
 125. Valid Palindrome
 167. Two Sum II Input Array Is Sorted
 15. 3Sum
