@@ -249,6 +249,7 @@ Algos: Two Pointers
 
 
 Stack:
+Algos: Stacks
 20. Valid Parentheses
 155. Min Stack
 150. Evaluate Reverse Polish Notation
