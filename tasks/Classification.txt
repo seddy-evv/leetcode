@@ -259,6 +259,7 @@ Algos: Stacks
 
 
 Binary Search:
+Algos: Search Array, Search Range
 704. Binary Search
 - 74. Search a 2D Matrix
 - 875. Koko Eating Bananas
