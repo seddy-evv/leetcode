@@ -269,6 +269,7 @@ Algos: Search Array, Search Range
 
 
 Sliding Window:
+Algos: Sliding Window Fixed Size, Sliding Window Variable Size
 121. Best Time to Buy And Sell Stock
 3. Longest Substring Without Repeating Characters
 424. Longest Repeating Character Replacement
