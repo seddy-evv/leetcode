@@ -279,6 +279,7 @@ Algos: Sliding Window Fixed Size, Sliding Window Variable Size
 
 
 Linked List:
+Algos: Singly Linked Lists, Doubly Linked Lists, Fast and Slow Pointers
 206. Reverse Linked List
 21. Merge Two Sorted Lists
 141. Linked List Cycle
