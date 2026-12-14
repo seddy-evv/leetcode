@@ -294,6 +294,7 @@ Algos: Singly Linked Lists, Doubly Linked Lists, Fast and Slow Pointers
 
 
 Trees:
+Alogs: BST Insert and Remove, Depth-First Search, Breadth-First Search, BST Sets and Maps, Iterative DFS
 110. Balanced Binary Tree
 102. Binary Tree Level Order Traversal
 124. Binary Tree Maximum Path Sum
